@@ -4,6 +4,16 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Saturated vs Unsaturated Fats — Interactive</title>
+<meta name="description" content="An interactive look at why the shape of a fat molecule decides whether it is solid or liquid — and how it treats your LDL cholesterol." />
+<link rel="canonical" href="https://feureau.github.io/demos/Saturated-Unsaturated-Fats/" />
+<meta name="theme-color" content="#0b1118" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Feureau" />
+<meta property="og:title" content="Saturated vs Unsaturated Fats — Interactive" />
+<meta property="og:description" content="An interactive look at why the shape of a fat molecule decides whether it is solid or liquid — and how it treats your LDL cholesterol." />
+<meta property="og:url" content="https://feureau.github.io/demos/Saturated-Unsaturated-Fats/" />
+<meta property="og:image" content="https://feureau.github.io/assets/img/og.png" />
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml" />
 <style>
   :root{
     --bg:#0b1118;
@@ -29,6 +39,19 @@
     line-height:1.55;
   }
   .wrap{max-width:960px;margin:0 auto}
+
+  .back-link{
+    display:inline-flex;
+    align-items:center;
+    gap:0.35rem;
+    color:var(--muted);
+    text-decoration:none;
+    font-size:.88rem;
+    font-weight:500;
+    margin-bottom:1.25rem;
+    transition:color .15s ease;
+  }
+  .back-link:hover{color:var(--accent)}
 
   header h1{
     font-size:clamp(1.35rem,3.4vw,2rem);
@@ -315,6 +338,7 @@
 </head>
 <body>
 <div class="wrap">
+  <a class="back-link" href="../index.html">&larr; All demos</a>
 
   <header>
     <h1>Saturated, Unsaturated &amp; the <span>Double Bond</span></h1>

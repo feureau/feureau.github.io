@@ -136,11 +136,11 @@ Get-ChildItem -Recurse -Filter *.html | ForEach-Object {
 - `assets/js/site.js` is a classic script, not a module, and only adds: the
   footer year, the blog tag filter and closing the mobile menu after a link tap.
 
-## Still to add later
+## Social previews
 
-- `assets/img/og.png` (1200&times;630) plus this line in each `<head>`:
-  `<meta property="og:image" content="https://feureau.github.io/assets/img/og.png">`
-  for richer link previews.
+`assets/img/og.png` (1200&times;630) is present and referenced in each `<head>` via:
+`<meta property="og:image" content="https://feureau.github.io/assets/img/og.png">`
+for rich link previews.
 
 ## Deploying
 

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://feureau.github.io/</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-10-27</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -12,13 +12,18 @@
   </url>
   <url>
     <loc>https://feureau.github.io/projects/</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-10-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://feureau.github.io/blog/</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-10-27</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feureau.github.io/blog/sanzo-wada-viewer/</loc>
+    <lastmod>2026-10-01</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://feureau.github.io/blog/hello-world/</loc>
@@ -32,7 +37,7 @@
   </url>
   <url>
     <loc>https://feureau.github.io/demos/</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-10-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -41,8 +46,13 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://feureau.github.io/demos/Saturated-Unsaturated-Fats/</loc>
+    <lastmod>2026-10-27</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://feureau.github.io/links/</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-10-27</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
